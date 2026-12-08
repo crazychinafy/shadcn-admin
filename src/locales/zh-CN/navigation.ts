@@ -1,0 +1,33 @@
+export const navigation = {
+  general: '常用功能',
+  dashboard: '数据概览',
+  tasks: '任务管理',
+  apps: '应用管理',
+  chats: '消息中心',
+  users: '用户管理',
+  pages: '页面',
+  auth: '身份验证',
+  signIn: '登录',
+  alternateSignIn: '登录（双栏）',
+  signUp: '注册',
+  forgotPassword: '忘记密码',
+  otp: '验证码验证',
+  errors: '错误页面',
+  other: '其他',
+  settings: '设置',
+  profile: '个人资料',
+  account: '账户设置',
+  appearance: '外观设置',
+  notifications: '通知设置',
+  display: '显示设置',
+  help: '帮助中心',
+} as const
+
+export const themeText = {
+  name: '主题',
+  settings: '主题设置',
+  toggle: '切换主题',
+  light: '浅色',
+  dark: '深色',
+  system: '跟随系统',
+} as const
