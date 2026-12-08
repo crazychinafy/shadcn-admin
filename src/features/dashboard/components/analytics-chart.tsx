@@ -1,4 +1,13 @@
-import { Area, AreaChart, ResponsiveContainer, XAxis, YAxis } from 'recharts'
+import { number } from '@/locales/zh-CN/format'
+import {
+  Area,
+  AreaChart,
+  ResponsiveContainer,
+  XAxis,
+  YAxis,
+  Tooltip,
+  Legend,
+} from 'recharts'
 
 const data = [
   {
@@ -55,6 +64,8 @@ export function AnalyticsChart() {
           tickLine={false}
           axisLine={false}
         />
+        <Tooltip formatter={(value) => number.format(Number(value))} />
+        <Legend />
         <Area
           type='monotone'
           dataKey='clicks'

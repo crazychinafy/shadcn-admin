@@ -1,10 +1,12 @@
 import * as React from 'react'
+import { calendarDay, locale } from '@/locales/zh-CN/format'
 import {
   ChevronDownIcon,
   ChevronLeftIcon,
   ChevronRightIcon,
 } from 'lucide-react'
 import { DayButton, DayPicker, getDefaultClassNames } from 'react-day-picker'
+import { zhCN } from 'react-day-picker/locale'
 import { cn } from '@/lib/utils'
 import { Button, buttonVariants } from '@/components/ui/button'
 
@@ -15,6 +17,7 @@ function Calendar({
   captionLayout = 'label',
   buttonVariant = 'ghost',
   formatters,
+  labels,
   components,
   ...props
 }: React.ComponentProps<typeof DayPicker> & {
@@ -32,9 +35,28 @@ function Calendar({
         className
       )}
       captionLayout={captionLayout}
+      locale={zhCN}
+      labels={{
+        labelNav: () => '月份导航',
+        labelPrevious: () => '上个月',
+        labelNext: () => '下个月',
+        labelMonthDropdown: () => '选择月份',
+        labelYearDropdown: () => '选择年份',
+        labelWeekNumberHeader: () => '周数',
+        labelWeekNumber: (week) => `第 ${week} 周`,
+        labelDayButton: (date, modifiers) =>
+          [
+            calendarDay.format(date),
+            modifiers.today && '今天',
+            modifiers.selected && '已选中',
+          ]
+            .filter(Boolean)
+            .join('，'),
+        ...labels,
+      }}
       formatters={{
         formatMonthDropdown: (date) =>
-          date.toLocaleString('default', { month: 'short' }),
+          date.toLocaleString(locale, { month: 'short' }),
         ...formatters,
       }}
       classNames={{
@@ -187,7 +209,7 @@ function CalendarDayButton({
       ref={ref}
       variant='ghost'
       size='icon'
-      data-day={day.date.toLocaleDateString()}
+      data-day={day.date.toLocaleDateString(locale)}
       data-selected-single={
         modifiers.selected &&
         !modifiers.range_start &&

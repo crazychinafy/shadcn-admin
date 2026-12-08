@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Fragment } from 'react/jsx-runtime'
-import { format } from 'date-fns'
+import { calendarDate, clockTime } from '@/locales/zh-CN/format'
 import {
   ArrowLeft,
   MoreVertical,
@@ -46,7 +46,7 @@ export function Chats() {
 
   const currentMessage = selectedUser?.messages.reduce(
     (acc: Record<string, Convo[]>, obj) => {
-      const key = format(obj.timestamp, 'd MMM, yyyy')
+      const key = calendarDate.format(new Date(obj.timestamp))
 
       // Create an array for the category if it doesn't exist
       if (!acc[key]) {
@@ -251,7 +251,7 @@ export function Chats() {
                                       'text-end text-primary-foreground/85'
                                   )}
                                 >
-                                  {format(msg.timestamp, 'h:mm a')}
+                                  {clockTime.format(new Date(msg.timestamp))}
                                 </span>
                               </div>
                             ))}

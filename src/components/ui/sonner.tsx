@@ -1,12 +1,14 @@
 import { Toaster as Sonner, ToasterProps } from 'sonner'
 import { useTheme } from '@/context/theme-provider'
 
-export function Toaster({ ...props }: ToasterProps) {
+export function Toaster({ toastOptions, ...props }: ToasterProps) {
   const { theme = 'system' } = useTheme()
 
   return (
     <Sonner
       theme={theme as ToasterProps['theme']}
+      containerAriaLabel='通知'
+      toastOptions={{ closeButtonAriaLabel: '关闭通知', ...toastOptions }}
       className='toaster group [&_div[data-content]]:w-full'
       style={
         {

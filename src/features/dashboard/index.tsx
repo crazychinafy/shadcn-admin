@@ -1,3 +1,4 @@
+import { money, number } from '@/locales/zh-CN/format'
 import { navigation } from '@/locales/zh-CN/navigation'
 import { Button } from '@/components/ui/button'
 import {
@@ -77,7 +78,9 @@ export function Dashboard() {
                   </svg>
                 </CardHeader>
                 <CardContent>
-                  <div className='text-2xl font-bold'>$45,231.89</div>
+                  <div className='text-2xl font-bold'>
+                    {money.format(45231.89)}
+                  </div>
                   <p className='text-xs text-muted-foreground'>+20.1% 较上月</p>
                 </CardContent>
               </Card>
@@ -100,7 +103,9 @@ export function Dashboard() {
                   </svg>
                 </CardHeader>
                 <CardContent>
-                  <div className='text-2xl font-bold'>+2350</div>
+                  <div className='text-2xl font-bold'>
+                    +{number.format(2350)}
+                  </div>
                   <p className='text-xs text-muted-foreground'>
                     +180.1% 较上月
                   </p>
@@ -124,7 +129,9 @@ export function Dashboard() {
                   </svg>
                 </CardHeader>
                 <CardContent>
-                  <div className='text-2xl font-bold'>+12,234</div>
+                  <div className='text-2xl font-bold'>
+                    +{number.format(12234)}
+                  </div>
                   <p className='text-xs text-muted-foreground'>+19% 较上月</p>
                 </CardContent>
               </Card>
@@ -147,7 +154,9 @@ export function Dashboard() {
                   </svg>
                 </CardHeader>
                 <CardContent>
-                  <div className='text-2xl font-bold'>+573</div>
+                  <div className='text-2xl font-bold'>
+                    +{number.format(573)}
+                  </div>
                   <p className='text-xs text-muted-foreground'>
                     +201 较上一小时
                   </p>

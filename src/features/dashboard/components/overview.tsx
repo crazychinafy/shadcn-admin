@@ -1,4 +1,12 @@
-import { Bar, BarChart, ResponsiveContainer, XAxis, YAxis } from 'recharts'
+import { money } from '@/locales/zh-CN/format'
+import {
+  Bar,
+  BarChart,
+  ResponsiveContainer,
+  XAxis,
+  YAxis,
+  Tooltip,
+} from 'recharts'
 
 const data = [
   {
@@ -68,8 +76,9 @@ export function Overview() {
           fontSize={12}
           tickLine={false}
           axisLine={false}
-          tickFormatter={(value) => `$${value}`}
+          tickFormatter={(value: number) => money.format(value)}
         />
+        <Tooltip formatter={(value) => money.format(Number(value))} />
         <Bar
           dataKey='total'
           name='收入'

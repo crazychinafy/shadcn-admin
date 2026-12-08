@@ -1,5 +1,6 @@
 import { StrictMode } from 'react'
 import ReactDOM from 'react-dom/client'
+import { z } from 'zod'
 import { AxiosError } from 'axios'
 import {
   QueryCache,
@@ -9,6 +10,7 @@ import {
 import { RouterProvider, createRouter } from '@tanstack/react-router'
 import { errors } from '@/locales/zh-CN/errors'
 import { toast } from 'sonner'
+import { zhCN } from 'zod/locales'
 import { useAuthStore } from '@/stores/auth-store'
 import { handleServerError } from '@/lib/handle-server-error'
 import { DirectionProvider } from './context/direction-provider'
@@ -18,6 +20,8 @@ import { ThemeProvider } from './context/theme-provider'
 import { routeTree } from './routeTree.gen'
 // Styles
 import './styles/index.css'
+
+z.config(zhCN())
 
 const queryClient = new QueryClient({
   defaultOptions: {
