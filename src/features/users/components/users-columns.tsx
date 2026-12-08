@@ -61,7 +61,9 @@ export const usersColumns: ColumnDef<User>[] = [
     ),
     cell: ({ row }) => {
       const { firstName, lastName } = row.original
-      const fullName = `${firstName} ${lastName}`
+      const fullName = /^[\p{Script=Han}]+$/u.test(firstName + lastName)
+        ? lastName + firstName
+        : `${firstName} ${lastName}`
       return <LongText className='max-w-36'>{fullName}</LongText>
     },
     meta: { className: 'w-36' },

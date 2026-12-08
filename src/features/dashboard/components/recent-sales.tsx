@@ -13,7 +13,7 @@ export function RecentSales() {
           <div className='space-y-1'>
             <p className='text-sm leading-none font-medium'>林悦</p>
             <p className='text-sm [overflow-wrap:anywhere] text-muted-foreground'>
-              olivia.martin@email.com
+              lin.yue@example.com
             </p>
           </div>
           <div className='font-medium'>+{money.format(1999)}</div>
@@ -28,7 +28,7 @@ export function RecentSales() {
           <div className='space-y-1'>
             <p className='text-sm leading-none font-medium'>李晨</p>
             <p className='text-sm [overflow-wrap:anywhere] text-muted-foreground'>
-              jackson.lee@email.com
+              li.chen@example.com
             </p>
           </div>
           <div className='font-medium'>+{money.format(39)}</div>
@@ -43,7 +43,7 @@ export function RecentSales() {
           <div className='space-y-1'>
             <p className='text-sm leading-none font-medium'>陈思雨</p>
             <p className='text-sm [overflow-wrap:anywhere] text-muted-foreground'>
-              isabella.nguyen@email.com
+              chen.siyu@example.com
             </p>
           </div>
           <div className='font-medium'>+{money.format(299)}</div>
@@ -59,7 +59,7 @@ export function RecentSales() {
           <div className='space-y-1'>
             <p className='text-sm leading-none font-medium'>金宇</p>
             <p className='text-sm [overflow-wrap:anywhere] text-muted-foreground'>
-              will@email.com
+              jin.yu@example.com
             </p>
           </div>
           <div className='font-medium'>+{money.format(99)}</div>
@@ -75,7 +75,7 @@ export function RecentSales() {
           <div className='space-y-1'>
             <p className='text-sm leading-none font-medium'>周晓</p>
             <p className='text-sm [overflow-wrap:anywhere] text-muted-foreground'>
-              sofia.davis@email.com
+              zhou.xiao@example.com
             </p>
           </div>
           <div className='font-medium'>+{money.format(39)}</div>

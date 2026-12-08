@@ -29,8 +29,8 @@ import { type SidebarData } from '../types'
 
 export const sidebarData: SidebarData = {
   user: {
-    name: 'satnaing',
-    email: 'satnaingdev@gmail.com',
+    name: '林悦',
+    email: 'lin.yue@example.com',
     avatar: '/avatars/shadcn.jpg',
   },
   teams: [

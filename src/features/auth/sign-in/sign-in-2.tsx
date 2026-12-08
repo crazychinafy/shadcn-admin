@@ -70,7 +70,7 @@ export function SignIn2() {
           src={dashboardDark}
           className='hidden dark:block'
           width={1024}
-          height={1138}
+          height={1151}
           alt='管理后台预览'
         />
       </div>

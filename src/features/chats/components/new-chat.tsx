@@ -70,6 +70,7 @@ export function NewChat({ users, onOpenChange, open }: NewChatProps) {
                       handleRemoveUser(user.id)
                     }
                   }}
+                  aria-label={`移除${user.fullName}`}
                   onClick={() => handleRemoveUser(user.id)}
                 >
                   <X className='h-3 w-3 text-muted-foreground hover:text-foreground' />

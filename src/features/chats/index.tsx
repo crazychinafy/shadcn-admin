@@ -87,6 +87,7 @@ export function Chats() {
                 <Button
                   size='icon'
                   variant='ghost'
+                  aria-label='新建聊天'
                   onClick={() => setCreateConversationDialog(true)}
                   className='rounded-lg'
                 >
@@ -177,6 +178,7 @@ export function Chats() {
                     size='icon'
                     variant='ghost'
                     className='-ms-2 h-full sm:hidden'
+                    aria-label='返回会话列表'
                     onClick={() => setMobileSelectedUser(null)}
                   >
                     <ArrowLeft className='rtl:rotate-180' />
@@ -208,6 +210,7 @@ export function Chats() {
                     size='icon'
                     variant='ghost'
                     className='hidden size-8 rounded-full sm:inline-flex lg:size-10'
+                    aria-label='视频通话'
                   >
                     <Video size={22} className='stroke-muted-foreground' />
                   </Button>
@@ -215,6 +218,7 @@ export function Chats() {
                     size='icon'
                     variant='ghost'
                     className='hidden size-8 rounded-full sm:inline-flex lg:size-10'
+                    aria-label='语音通话'
                   >
                     <Phone size={22} className='stroke-muted-foreground' />
                   </Button>
@@ -222,6 +226,7 @@ export function Chats() {
                     size='icon'
                     variant='ghost'
                     className='h-10 rounded-md sm:h-8 sm:w-4 lg:h-10 lg:w-6'
+                    aria-label='更多会话操作'
                   >
                     <MoreVertical className='stroke-muted-foreground sm:size-5' />
                   </Button>
@@ -272,6 +277,7 @@ export function Chats() {
                         type='button'
                         variant='ghost'
                         className='h-8 rounded-md'
+                        aria-label='更多发送选项'
                       >
                         <Plus size={20} className='stroke-muted-foreground' />
                       </Button>
@@ -280,6 +286,7 @@ export function Chats() {
                         type='button'
                         variant='ghost'
                         className='hidden h-8 rounded-md lg:inline-flex'
+                        aria-label='添加图片'
                       >
                         <ImagePlus
                           size={20}
@@ -291,6 +298,7 @@ export function Chats() {
                         type='button'
                         variant='ghost'
                         className='hidden h-8 rounded-md lg:inline-flex'
+                        aria-label='添加附件'
                       >
                         <Paperclip
                           size={20}
@@ -310,6 +318,7 @@ export function Chats() {
                       variant='ghost'
                       size='icon'
                       className='hidden sm:inline-flex'
+                      aria-label='发送消息'
                     >
                       <Send size={20} />
                     </Button>

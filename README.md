@@ -1,131 +1,56 @@
-# Shadcn Admin Dashboard
+# 管理后台
 
-Admin Dashboard UI crafted with Shadcn and Vite. Built with responsiveness and accessibility in mind.
+基于 shadcn/ui 和 Vite 的简体中文管理后台。提供数据概览、任务管理、用户管理、应用集成、消息中心、账户设置及身份验证演示。
 
-![alt text](public/images/shadcn-admin.png)
+![管理后台数据概览](public/images/shadcn-admin.png)
 
-I've been creating dashboard UIs at work and for my personal projects. I always wanted to make a reusable collection of dashboard UI for future projects; and here it is now. While I've created a few custom components, some of the code is directly adapted from ShadcnUI examples.
+## 功能
 
-> This is not a starter project (template) though. I'll probably make one in the future.
+- 科技蓝品牌主题，支持浅色、深色和跟随系统
+- 响应式布局、可折叠侧边栏和从右到左的布局支持
+- 通过 Ctrl+K 或 ⌘K 搜索页面和主题命令
+- 中文表单验证、日期选择、数据表格和无障碍标签
+- 使用示例数据演示登录、邀请用户、任务导入等交互
 
-## Features
+## 技术栈
 
-- Light/dark mode
-- Responsive
-- Accessible
-- With built-in Sidebar component
-- Global search command
-- 10+ pages
-- Extra custom components
-- RTL support
+React、TypeScript、Vite、Tailwind CSS、shadcn/ui、Radix UI、TanStack Router、TanStack Table、TanStack Query、Zustand、Recharts 和 Lucide React。使用 ESLint、Prettier、Vitest 和 Playwright 验证修改。
 
-<details>
-<summary>Customized Components (click to expand)</summary>
+## 本地运行
 
-This project uses Shadcn UI components, but some have been slightly modified for better RTL (Right-to-Left) support and other improvements. These customized components differ from the original Shadcn UI versions.
+使用 `package.json` 中指定的 pnpm 版本。
 
-If you want to update components using the Shadcn CLI (e.g., `npx shadcn@latest add <component>`), it's generally safe for non-customized components. For the listed customized ones, you may need to manually merge changes to preserve the project's modifications and avoid overwriting RTL support or other updates.
-
-> If you don't require RTL support, you can safely update the 'RTL Updated Components' via the Shadcn CLI, as these changes are primarily for RTL compatibility. The 'Modified Components' may have other customizations to consider.
-
-### Modified Components
-
-- scroll-area
-- sonner
-- separator
-
-### RTL Updated Components
-
-- alert-dialog
-- calendar
-- command
-- dialog
-- dropdown-menu
-- select
-- table
-- sheet
-- sidebar
-- switch
-
-**Notes:**
-
-- **Modified Components**: These have general updates, potentially including RTL adjustments.
-- **RTL Updated Components**: These have specific changes for RTL language support (e.g., layout, positioning).
-- For implementation details, check the source files in `src/components/ui/`.
-- All other Shadcn UI components in the project are standard and can be safely updated via the CLI.
-
-</details>
-
-## Tech Stack
-
-**UI:** [ShadcnUI](https://ui.shadcn.com) (TailwindCSS + RadixUI)
-
-**Build Tool:** [Vite](https://vitejs.dev/)
-
-**Routing:** [TanStack Router](https://tanstack.com/router/latest)
-
-**Type Checking:** [TypeScript](https://www.typescriptlang.org/)
-
-**Linting/Formatting:** [ESLint](https://eslint.org/) & [Prettier](https://prettier.io/)
-
-**Icons:** [Lucide Icons](https://lucide.dev/icons/), [Tabler Icons](https://tabler.io/icons) (Brand icons only)
-
-## Run Locally
-
-Clone the project
-
-```bash
-  git clone https://github.com/satnaing/shadcn-admin.git
+```sh
+git clone https://github.com/crazychinafy/shadcn-admin.git
+cd shadcn-admin
+pnpm install --frozen-lockfile
+pnpm dev
 ```
 
-Go to the project directory
+## 检查与测试
 
-```bash
-  cd shadcn-admin
+```sh
+pnpm lint
+pnpm build
+pnpm test:browser:install
+pnpm test
+pnpm format:check
+node scripts/check-i18n.mjs
 ```
 
-Install dependencies (pnpm 10 or newer)
+生产预览启动后，可运行 Playwright 路由与交互回归。截图保存在操作系统的临时目录中，脚本会输出位置。
 
-```bash
-  pnpm install
+```sh
+pnpm preview --host 127.0.0.1 --port 4173
+node scripts/check-browser.mjs http://127.0.0.1:4173
 ```
 
-Start the server
+常用文案位于 `src/locales/zh-CN/`。主题变量位于 `src/styles/theme.css`。更新 shadcn/ui 组件时，请合并现有的中文标签、主题和 RTL 适配。日历、弹窗、侧边栏、通知、命令菜单和数据表格均有本项目的定制行为。
 
-```bash
-  pnpm run dev
-```
+部署到公开域名时，可将 `index.html` 中的分享图片地址设置为该站点的完整 URL。
 
-## Sponsoring this project ❤️
+## 来源与许可证
 
-If you find this project helpful or use this in your own work, consider [sponsoring me](https://github.com/sponsors/satnaing) to support development and maintenance. You can [buy me a coffee](https://buymeacoffee.com/satnaing) as well. Don’t worry, every penny helps. Thank you! 🙏
+项目基于 [@satnaing 的 shadcn-admin](https://github.com/satnaing/shadcn-admin)。感谢原项目赞助商 [Shadcnblocks](https://www.shadcnblocks.com/admin-dashboard)。
 
-For questions or sponsorship inquiries, feel free to reach out at [satnaingdev@gmail.com](mailto:satnaingdev@gmail.com).
-
-### Current Sponsors
-
-<table>
-  <tr>
-    <td align="center" width="140">
-      <a href="https://www.shadcnblocks.com/admin-dashboard">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset=".github/assets/sponsors/shadcnblocks-white.svg">
-          <img src=".github/assets/sponsors/shadcnblocks.svg" alt="" height="64">
-        </picture>
-        <br>
-        <b>Shadcnblocks</b>
-      </a>
-    </td>
-    <td align="center" width="140">
-      <a href="mailto:satnaingdev@gmail.com?subject=shadcn-admin%20sponsorship">Your logo here</a>
-    </td>
-  </tr>
-</table>
-
-## Author
-
-Crafted with 🤍 by [@satnaing](https://github.com/satnaing)
-
-## License
-
-Licensed under the [MIT License](https://choosealicense.com/licenses/mit/)
+本项目采用 [MIT 许可证](LICENSE)。

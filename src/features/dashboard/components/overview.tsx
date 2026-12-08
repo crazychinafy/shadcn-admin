@@ -72,6 +72,7 @@ export function Overview() {
         />
         <YAxis
           direction='ltr'
+          width={80}
           stroke='var(--muted-foreground)'
           fontSize={12}
           tickLine={false}
