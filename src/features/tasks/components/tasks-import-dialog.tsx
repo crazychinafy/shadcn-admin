@@ -1,5 +1,5 @@
 import { z } from 'zod'
-import { useForm } from 'react-hook-form'
+import { useForm, useWatch } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { common } from '@/locales/zh-CN/common'
 import { showSubmittedData } from '@/lib/show-submitted-data'
@@ -50,6 +50,7 @@ export function TasksImportDialog({
   })
 
   const fileRef = form.register('file')
+  const file = useWatch({ control: form.control, name: 'file' })
 
   const onSubmit = () => {
     const file = form.getValues('file')
@@ -86,14 +87,25 @@ export function TasksImportDialog({
               render={() => (
                 <FormItem className='my-2'>
                   <FormLabel>文件</FormLabel>
-                  <FormControl>
-                    <Input
-                      type='file'
-                      accept='text/csv'
-                      {...fileRef}
-                      className='h-8 py-0'
-                    />
-                  </FormControl>
+                  <div className='relative flex min-w-0 items-center gap-3 rounded-md border border-input p-2 text-sm focus-within:ring-2 focus-within:ring-ring'>
+                    <FormControl>
+                      <Input
+                        type='file'
+                        accept='text/csv'
+                        {...fileRef}
+                        className='absolute inset-0 size-full cursor-pointer opacity-0'
+                      />
+                    </FormControl>
+                    <span aria-hidden='true' className='shrink-0 font-medium'>
+                      选择文件
+                    </span>
+                    <span
+                      aria-hidden='true'
+                      className='truncate text-muted-foreground'
+                    >
+                      {file?.[0]?.name ?? '未选择文件'}
+                    </span>
+                  </div>
                   <FormMessage />
                 </FormItem>
               )}

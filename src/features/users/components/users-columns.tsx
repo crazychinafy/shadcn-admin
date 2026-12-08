@@ -57,7 +57,7 @@ export const usersColumns: ColumnDef<User>[] = [
   {
     id: 'fullName',
     header: ({ column }) => (
-      <DataTableColumnHeader column={column} title='姓名' />
+      <DataTableColumnHeader column={column} title={tables.fullName} />
     ),
     cell: ({ row }) => {
       const { firstName, lastName } = row.original
@@ -66,10 +66,11 @@ export const usersColumns: ColumnDef<User>[] = [
         : `${firstName} ${lastName}`
       return <LongText className='max-w-36'>{fullName}</LongText>
     },
-    meta: { className: 'w-36' },
+    meta: { className: 'w-36', label: tables.fullName },
   },
   {
     accessorKey: 'email',
+    meta: { label: common.email },
     header: ({ column }) => (
       <DataTableColumnHeader column={column} title={common.email} />
     ),
@@ -79,8 +80,9 @@ export const usersColumns: ColumnDef<User>[] = [
   },
   {
     accessorKey: 'phoneNumber',
+    meta: { label: tables.phoneNumber },
     header: ({ column }) => (
-      <DataTableColumnHeader column={column} title='手机号码' />
+      <DataTableColumnHeader column={column} title={tables.phoneNumber} />
     ),
     cell: ({ row }) => <div>{row.getValue('phoneNumber')}</div>,
     enableSorting: false,

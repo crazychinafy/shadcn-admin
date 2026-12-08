@@ -112,7 +112,7 @@ export function Apps() {
               onChange={handleSearch}
             />
             <Select value={appType} onValueChange={handleTypeChange}>
-              <SelectTrigger className='w-36'>
+              <SelectTrigger aria-label='应用状态' className='w-36'>
                 <SelectValue>{appText.get(appType)}</SelectValue>
               </SelectTrigger>
               <SelectContent>
@@ -124,7 +124,7 @@ export function Apps() {
           </div>
 
           <Select value={sort} onValueChange={handleSortChange}>
-            <SelectTrigger className='w-16'>
+            <SelectTrigger aria-label='应用排序' className='w-16'>
               <SelectValue>
                 <SlidersHorizontal size={18} />
               </SelectValue>

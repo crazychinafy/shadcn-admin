@@ -53,8 +53,8 @@ type ProfileFormValues = z.infer<typeof profileFormSchema>
 const defaultValues: Partial<ProfileFormValues> = {
   bio: '关注设计和前端开发。',
   urls: [
-    { value: 'https://shadcn.com' },
-    { value: 'http://twitter.com/shadcn' },
+    { value: 'https://example.com' },
+    { value: 'https://example.com/lin-yue' },
   ],
 }
 
@@ -83,7 +83,7 @@ export function ProfileForm() {
             <FormItem>
               <FormLabel>用户名</FormLabel>
               <FormControl>
-                <Input placeholder='shadcn' {...field} />
+                <Input placeholder='lin_yue' {...field} />
               </FormControl>
               <FormDescription>
                 公开显示名可以使用真名或昵称，每 30 天可更改一次。

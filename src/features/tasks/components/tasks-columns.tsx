@@ -45,10 +45,11 @@ export const tasksColumns: ColumnDef<Task>[] = [
   {
     accessorKey: 'title',
     header: ({ column }) => (
-      <DataTableColumnHeader column={column} title='任务标题' />
+      <DataTableColumnHeader column={column} title={tables.taskTitle} />
     ),
     meta: {
       className: 'ps-1 max-w-0 w-2/3',
+      label: tables.taskTitle,
       tdClassName: 'ps-4',
     },
     cell: ({ row }) => {
@@ -67,7 +68,7 @@ export const tasksColumns: ColumnDef<Task>[] = [
     header: ({ column }) => (
       <DataTableColumnHeader column={column} title={common.status} />
     ),
-    meta: { className: 'ps-1', tdClassName: 'ps-4' },
+    meta: { className: 'ps-1', tdClassName: 'ps-4', label: common.status },
     cell: ({ row }) => {
       const status = statuses.find(
         (status) => status.value === row.getValue('status')
@@ -93,9 +94,9 @@ export const tasksColumns: ColumnDef<Task>[] = [
   {
     accessorKey: 'priority',
     header: ({ column }) => (
-      <DataTableColumnHeader column={column} title='优先级' />
+      <DataTableColumnHeader column={column} title={tables.priority} />
     ),
-    meta: { className: 'ps-1', tdClassName: 'ps-3' },
+    meta: { className: 'ps-1', tdClassName: 'ps-3', label: tables.priority },
     cell: ({ row }) => {
       const priority = priorities.find(
         (priority) => priority.value === row.getValue('priority')

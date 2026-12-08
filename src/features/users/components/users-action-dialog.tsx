@@ -283,7 +283,7 @@ export function UsersActionDialog({
                     <FormLabel className='col-span-2 text-end'>密码</FormLabel>
                     <FormControl>
                       <PasswordInput
-                        placeholder='示例：S3cur3P@ssw0rd'
+                        placeholder='请输入密码'
                         className='col-span-4'
                         {...field}
                       />
@@ -303,7 +303,7 @@ export function UsersActionDialog({
                     <FormControl>
                       <PasswordInput
                         disabled={!isPasswordTouched}
-                        placeholder='示例：S3cur3P@ssw0rd'
+                        placeholder='请输入密码'
                         className='col-span-4'
                         {...field}
                       />
