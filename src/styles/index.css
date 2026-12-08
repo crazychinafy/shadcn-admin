@@ -11,7 +11,7 @@
     scrollbar-color: var(--border) transparent;
   }
   html {
-    @apply overflow-x-hidden;
+    @apply overflow-x-hidden bg-background;
   }
   body {
     @apply min-h-svh w-full bg-background text-foreground has-[div[data-variant='inset']]:bg-sidebar;
@@ -36,6 +36,13 @@
       font-size: 16px !important;
     }
   }
+}
+
+.recharts-default-tooltip {
+  background-color: var(--popover) !important;
+  border-color: var(--border) !important;
+  border-radius: var(--radius-sm);
+  color: var(--popover-foreground);
 }
 
 @utility container {

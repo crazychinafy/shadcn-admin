@@ -53,13 +53,13 @@ export function AnalyticsChart() {
       <AreaChart data={data}>
         <XAxis
           dataKey='name'
-          stroke='#888888'
+          stroke='var(--muted-foreground)'
           fontSize={12}
           tickLine={false}
           axisLine={false}
         />
         <YAxis
-          stroke='#888888'
+          stroke='var(--muted-foreground)'
           fontSize={12}
           tickLine={false}
           axisLine={false}
@@ -70,18 +70,16 @@ export function AnalyticsChart() {
           type='monotone'
           dataKey='clicks'
           name='点击量'
-          stroke='currentColor'
-          className='text-primary'
-          fill='currentColor'
+          stroke='var(--chart-1)'
+          fill='var(--chart-1)'
           fillOpacity={0.15}
         />
         <Area
           type='monotone'
           dataKey='uniques'
           name='独立访客'
-          stroke='currentColor'
-          className='text-muted-foreground'
-          fill='currentColor'
+          stroke='var(--chart-2)'
+          fill='var(--chart-2)'
           fillOpacity={0.1}
         />
       </AreaChart>

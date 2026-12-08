@@ -65,26 +65,28 @@ export function Overview() {
       <BarChart data={data}>
         <XAxis
           dataKey='name'
-          stroke='#888888'
+          stroke='var(--muted-foreground)'
           fontSize={12}
           tickLine={false}
           axisLine={false}
         />
         <YAxis
           direction='ltr'
-          stroke='#888888'
+          stroke='var(--muted-foreground)'
           fontSize={12}
           tickLine={false}
           axisLine={false}
           tickFormatter={(value: number) => money.format(value)}
         />
-        <Tooltip formatter={(value) => money.format(Number(value))} />
+        <Tooltip
+          cursor={{ fill: 'var(--muted)' }}
+          formatter={(value) => money.format(Number(value))}
+        />
         <Bar
           dataKey='total'
           name='收入'
-          fill='currentColor'
+          fill='var(--chart-1)'
           radius={[4, 4, 0, 0]}
-          className='fill-primary'
         />
       </BarChart>
     </ResponsiveContainer>

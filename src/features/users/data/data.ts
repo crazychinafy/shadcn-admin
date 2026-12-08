@@ -2,13 +2,10 @@ import { Shield, UserCheck, Users, CreditCard } from 'lucide-react'
 import { type UserStatus } from './schema'
 
 export const callTypes = new Map<UserStatus, string>([
-  ['active', 'bg-teal-100/30 text-teal-900 dark:text-teal-200 border-teal-200'],
-  ['inactive', 'bg-neutral-300/40 border-neutral-300'],
-  ['invited', 'bg-sky-200/40 text-sky-900 dark:text-sky-100 border-sky-300'],
-  [
-    'suspended',
-    'bg-destructive/10 dark:bg-destructive/50 text-destructive dark:text-primary border-destructive/10',
-  ],
+  ['active', 'border-success/30 bg-success/10 text-success-text'],
+  ['inactive', 'border-border bg-muted text-muted-foreground'],
+  ['invited', 'border-info/30 bg-info/10 text-info-text'],
+  ['suspended', 'border-destructive/30 bg-destructive/10 text-destructive'],
 ])
 
 export const userStatusText = {

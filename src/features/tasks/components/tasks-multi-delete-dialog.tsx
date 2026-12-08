@@ -1,3 +1,5 @@
+'use client'
+
 import { useState } from 'react'
 import { type Table } from '@tanstack/react-table'
 import { common } from '@/locales/zh-CN/common'
@@ -8,8 +10,6 @@ import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { ConfirmDialog } from '@/components/confirm-dialog'
-
-;('use client')
 
 type TaskMultiDeleteDialogProps<TData> = {
   open: boolean

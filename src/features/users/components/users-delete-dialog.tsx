@@ -1,3 +1,5 @@
+'use client'
+
 import { useState } from 'react'
 import { common } from '@/locales/zh-CN/common'
 import { AlertTriangle } from 'lucide-react'
@@ -8,8 +10,6 @@ import { Label } from '@/components/ui/label'
 import { ConfirmDialog } from '@/components/confirm-dialog'
 import { roles } from '../data/data'
 import { type User } from '../data/schema'
-
-;('use client')
 
 type UserDeleteDialogProps = {
   open: boolean

@@ -68,6 +68,7 @@ describe('ConfigDrawer (integration)', () => {
 
   describe('theme preference', () => {
     it('applies light theme to <html> and cookie', async () => {
+      setCookie('vite-ui-theme', 'dark')
       const screen = await renderConfigDrawer()
       await openDrawer(screen)
       await userEvent.click(screen.getByRole('radio', { name: /选择浅色/u }))
@@ -88,7 +89,7 @@ describe('ConfigDrawer (integration)', () => {
     })
 
     it('applies system theme: stores cookie and applies a resolved light or dark class', async () => {
-      // Pre-seed light so mounted theme is not system; re-selecting System alone would not fire setTheme.
+      // Start from an explicit theme before selecting the system preference.
       setCookie('vite-ui-theme', 'light')
 
       const screen = await renderConfigDrawer()
@@ -166,7 +167,7 @@ describe('ConfigDrawer (integration)', () => {
           name: /恢复默认主题/u,
         })
       )
-      await vi.waitFor(() => expect(getCookie('vite-ui-theme')).toBe('system'))
+      await vi.waitFor(() => expect(getCookie('vite-ui-theme')).toBe('light'))
     })
 
     it('resets direction via section control after choosing RTL', async () => {

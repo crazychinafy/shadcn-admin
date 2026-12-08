@@ -33,9 +33,7 @@ describe('UsersDeleteDialog', () => {
       level: 2,
       name: /删除用户/u,
     })
-    const desc = getByText(
-      `确定要删除用户 ${MOCK_USER.username}？`
-    )
+    const desc = getByText(`确定要删除用户 ${MOCK_USER.username}？`)
     const usernameInput = getByRole('textbox', { name: /用户名/u })
     const cancelButton = getByRole('button', { name: /取消/u })
     const deleteButton = getByRole('button', { name: /删除/u })

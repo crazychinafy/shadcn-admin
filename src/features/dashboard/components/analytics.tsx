@@ -122,7 +122,7 @@ export function Analytics() {
                 { name: 'Twitter', value: 174 },
                 { name: '博客', value: 104 },
               ]}
-              barClass='bg-primary'
+              barClass='bg-chart-1'
               valueFormatter={(n) => `${n}`}
             />
           </CardContent>
@@ -139,7 +139,7 @@ export function Analytics() {
                 { name: '移动设备', value: 22 },
                 { name: '平板电脑', value: 4 },
               ]}
-              barClass='bg-muted-foreground'
+              barClass='bg-chart-2'
               valueFormatter={(n) => `${n}%`}
             />
           </CardContent>
