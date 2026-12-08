@@ -4,77 +4,77 @@
       "id": "conv1",
       "profile": "https://randomuser.me/api/portraits/men/32.jpg",
       "username": "alex_dev",
-      "fullName": "Alex John",
-      "title": "Senior Backend Dev",
+      "fullName": "张凯",
+      "title": "高级后端开发",
       "messages": [
         {
           "sender": "You",
-          "message": "See you later, Alex!",
+          "message": "回头见，张凯！",
           "timestamp": "2024-08-24T11:15:15"
         },
         {
           "sender": "Alex",
-          "message": "Alright, talk to you later!",
+          "message": "好，晚点聊！",
           "timestamp": "2024-08-24T11:11:30"
         },
         {
           "sender": "You",
-          "message": "For sure. Anyway, I should get back to reviewing the project.",
+          "message": "没错，我得先回去审查项目了。",
           "timestamp": "2024-08-23T09:26:50"
         },
         {
           "sender": "Alex",
-          "message": "Yeah, let me know what you think.",
+          "message": "好，看完告诉我你的想法。",
           "timestamp": "2024-08-23T09:25:15"
         },
         {
           "sender": "You",
-          "message": "Oh, nice! I've been waiting for that. I'll check it out later.",
+          "message": "太好了，我一直在等这个功能，晚点看看。",
           "timestamp": "2024-08-23T09:24:30"
         },
         {
           "sender": "Alex",
-          "message": "They've added a dark mode option! It looks really sleek.",
+          "message": "新版本加了深色模式，看起来很清爽。",
           "timestamp": "2024-08-23T09:23:10"
         },
         {
           "sender": "You",
-          "message": "No, not yet. What's new?",
+          "message": "还没有，有什么新变化？",
           "timestamp": "2024-08-23T09:22:00"
         },
         {
           "sender": "Alex",
-          "message": "By the way, have you seen the new feature update?",
+          "message": "对了，你看到新功能更新了吗？",
           "timestamp": "2024-08-23T09:21:05"
         },
         {
           "sender": "You",
-          "message": "Will do! Thanks, Alex.",
+          "message": "好的，谢谢张凯。",
           "timestamp": "2024-08-23T09:20:10"
         },
         {
           "sender": "Alex",
-          "message": "Great! Let me know if you need any help.",
+          "message": "太好了，需要帮忙就告诉我。",
           "timestamp": "2024-08-23T09:19:20"
         },
         {
           "sender": "You",
-          "message": "Almost done. Just need to review a few things.",
+          "message": "快完成了，还有几个地方需要核对。",
           "timestamp": "2024-08-23T09:18:45"
         },
         {
           "sender": "Alex",
-          "message": "I'm good, thanks! Did you finish the project?",
+          "message": "我挺好的，谢谢！项目做完了吗？",
           "timestamp": "2024-08-23T09:17:10"
         },
         {
           "sender": "You",
-          "message": "Hey Alex, I'm doing well! How about you?",
+          "message": "你好张凯，我挺好的，你呢？",
           "timestamp": "2024-08-23T09:16:30"
         },
         {
           "sender": "Alex",
-          "message": "Hey Bob, how are you doing?",
+          "message": "最近怎么样？",
           "timestamp": "2024-08-23T09:15:00"
         }
       ]
@@ -83,22 +83,22 @@
       "id": "conv2",
       "profile": "https://randomuser.me/api/portraits/women/45.jpg",
       "username": "taylor.codes",
-      "fullName": "Taylor Grande",
-      "title": "Tech Lead",
+      "fullName": "唐悦",
+      "title": "技术负责人",
       "messages": [
         {
           "sender": "Taylor",
-          "message": "Yeah, it's really well-explained. You should give it a try.",
+          "message": "讲得很清楚，值得试一试。",
           "timestamp": "2024-08-23T10:35:00"
         },
         {
           "sender": "You",
-          "message": "Not yet, is it good?",
+          "message": "还没有，内容怎么样？",
           "timestamp": "2024-08-23T10:32:00"
         },
         {
           "sender": "Taylor",
-          "message": "Hey, did you check out that new tutorial?",
+          "message": "你看过新教程了吗？",
           "timestamp": "2024-08-23T10:30:00"
         }
       ]
@@ -107,27 +107,27 @@
       "id": "conv3",
       "profile": "https://randomuser.me/api/portraits/men/54.jpg",
       "username": "john_stack",
-      "fullName": "John Doe",
-      "title": "QA",
+      "fullName": "吴晨",
+      "title": "测试工程师",
       "messages": [
         {
           "sender": "You",
-          "message": "Yep, see ya. 👋🏼",
+          "message": "好，回头见。👋🏼",
           "timestamp": "2024-08-22T18:59:00"
         },
         {
           "sender": "John",
-          "message": "Great, see you then!",
+          "message": "太好了，到时见！",
           "timestamp": "2024-08-22T18:55:00"
         },
         {
           "sender": "You",
-          "message": "Yes, same time as usual. I'll send the invite shortly.",
+          "message": "是的，时间照旧，我稍后发邀请。",
           "timestamp": "2024-08-22T18:50:00"
         },
         {
           "sender": "John",
-          "message": "Are we still on for the meeting tomorrow?",
+          "message": "明天的会议照常吗？",
           "timestamp": "2024-08-22T18:45:00"
         }
       ]
@@ -136,27 +136,27 @@
       "id": "conv4",
       "profile": "https://randomuser.me/api/portraits/women/29.jpg",
       "username": "megan_frontend",
-      "fullName": "Megan Flux",
-      "title": "Jr Developer",
+      "fullName": "梅晓",
+      "title": "初级开发工程师",
       "messages": [
         {
           "sender": "You",
-          "message": "Sure ✌🏼",
+          "message": "没问题。✌🏼",
           "timestamp": "2024-08-23T11:30:00"
         },
         {
           "sender": "Megan",
-          "message": "Thanks, appreciate it!",
+          "message": "好，谢谢你！",
           "timestamp": "2024-08-23T11:30:00"
         },
         {
           "sender": "You",
-          "message": "Sure thing! I'll take a look in the next hour.",
+          "message": "可以，我一小时内看一下。",
           "timestamp": "2024-08-23T11:25:00"
         },
         {
           "sender": "Megan",
-          "message": "Hey! Do you have time to review my PR today?",
+          "message": "你好，今天有空审查一下我的合并请求吗？",
           "timestamp": "2024-08-23T11:20:00"
         }
       ]
@@ -165,22 +165,22 @@
       "id": "conv5",
       "profile": "https://randomuser.me/api/portraits/men/72.jpg",
       "username": "dev_david",
-      "fullName": "David Brown",
-      "title": "Senior UI/UX Designer",
+      "fullName": "戴斌",
+      "title": "高级界面设计师",
       "messages": [
         {
           "sender": "You",
-          "message": "Great, I'll review them now!",
+          "message": "好的，我现在就看看！",
           "timestamp": "2024-08-23T12:00:00"
         },
         {
           "sender": "David",
-          "message": "Just sent you the files. Let me know if you need any changes.",
+          "message": "文件刚发给你，需要修改的话告诉我。",
           "timestamp": "2024-08-23T11:58:00"
         },
         {
           "sender": "David",
-          "message": "I finished the design for the dashboard. Thoughts?",
+          "message": "数据概览的设计已经完成，你觉得怎么样？",
           "timestamp": "2024-08-23T11:55:00"
         }
       ]
@@ -189,22 +189,22 @@
       "id": "conv6",
       "profile": "https://randomuser.me/api/portraits/women/68.jpg",
       "username": "julia.design",
-      "fullName": "Julia Carter",
-      "title": "Product Designer",
+      "fullName": "贾琳",
+      "title": "产品设计师",
       "messages": [
         {
           "sender": "Julia",
-          "message": "Same here! It's coming together nicely.",
+          "message": "我也期待！目前进展很顺利。",
           "timestamp": "2024-08-22T14:10:00"
         },
         {
           "sender": "You",
-          "message": "I'm really excited to see the final product!",
+          "message": "很期待看到最终成品！",
           "timestamp": "2024-08-22T14:15:00"
         },
         {
           "sender": "You",
-          "message": "How's the project looking on your end?",
+          "message": "你那边项目进展如何？",
           "timestamp": "2024-08-22T14:05:00"
         }
       ]
@@ -213,22 +213,22 @@
       "id": "conv7",
       "profile": "https://randomuser.me/api/portraits/men/24.jpg",
       "username": "brad_dev",
-      "fullName": "Brad Wilson",
-      "title": "CEO",
+      "fullName": "白伟",
+      "title": "首席执行官",
       "messages": [
         {
           "sender": "Brad",
-          "message": "Got it! Thanks for the update.",
+          "message": "收到，谢谢更新。",
           "timestamp": "2024-08-23T15:45:00"
         },
         {
           "sender": "You",
-          "message": "The release has been delayed to next week.",
+          "message": "发布已经延期到下周。",
           "timestamp": "2024-08-23T15:40:00"
         },
         {
           "sender": "Brad",
-          "message": "Hey, any news on the release?",
+          "message": "发布有新消息吗？",
           "timestamp": "2024-08-23T15:35:00"
         }
       ]
@@ -237,22 +237,22 @@
       "id": "conv8",
       "profile": "https://randomuser.me/api/portraits/women/34.jpg",
       "username": "katie_ui",
-      "fullName": "Katie Lee",
-      "title": "QA",
+      "fullName": "李佳",
+      "title": "测试工程师",
       "messages": [
         {
           "sender": "Katie",
-          "message": "I'll join the call in a few minutes.",
+          "message": "我几分钟后加入会议。",
           "timestamp": "2024-08-23T09:50:00"
         },
         {
           "sender": "You",
-          "message": "Perfect! We'll start as soon as you're in.",
+          "message": "很好，你一到我们就开始。",
           "timestamp": "2024-08-23T09:48:00"
         },
         {
           "sender": "Katie",
-          "message": "Is the meeting still on?",
+          "message": "会议还照常进行吗？",
           "timestamp": "2024-08-23T09:45:00"
         }
       ]
@@ -261,22 +261,22 @@
       "id": "conv9",
       "profile": "https://randomuser.me/api/portraits/men/67.jpg",
       "username": "matt_fullstack",
-      "fullName": "Matt Green",
-      "title": "Full-stack Dev",
+      "fullName": "马宁",
+      "title": "全栈开发工程师",
       "messages": [
         {
           "sender": "Matt",
-          "message": "Sure thing, I'll send over the updates shortly.",
+          "message": "没问题，稍后我把更新发过去。",
           "timestamp": "2024-08-23T10:25:00"
         },
         {
           "sender": "You",
-          "message": "Could you update the backend as well?",
+          "message": "能顺便更新后端吗？",
           "timestamp": "2024-08-23T10:23:00"
         },
         {
           "sender": "Matt",
-          "message": "The frontend updates are done. How does it look?",
+          "message": "前端已更新，你看效果怎么样？",
           "timestamp": "2024-08-23T10:20:00"
         }
       ]
@@ -285,22 +285,22 @@
       "id": "conv10",
       "profile": "https://randomuser.me/api/portraits/women/56.jpg",
       "username": "sophie_dev",
-      "fullName": "Sophie Alex",
-      "title": "Jr. Frontend Dev",
+      "fullName": "苏菲",
+      "title": "初级前端开发工程师",
       "messages": [
         {
           "sender": "You",
-          "message": "Thanks! I'll review your code and get back to you.",
+          "message": "谢谢！我会看一下代码，然后给你反馈。",
           "timestamp": "2024-08-23T16:10:00"
         },
         {
           "sender": "Sophie",
-          "message": "Let me know if you need anything else.",
+          "message": "还需要什么就告诉我。",
           "timestamp": "2024-08-23T16:05:00"
         },
         {
           "sender": "Sophie",
-          "message": "The feature is implemented. Can you review it?",
+          "message": "功能已经实现，可以帮我审查一下吗？",
           "timestamp": "2024-08-23T16:00:00"
         }
       ]

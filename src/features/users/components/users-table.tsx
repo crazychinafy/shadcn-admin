@@ -11,6 +11,7 @@ import {
   getSortedRowModel,
   useReactTable,
 } from '@tanstack/react-table'
+import { common } from '@/locales/zh-CN/common'
 import { cn } from '@/lib/utils'
 import { type NavigateFn, useTableUrlState } from '@/hooks/use-table-url-state'
 import {
@@ -22,7 +23,7 @@ import {
   TableRow,
 } from '@/components/ui/table'
 import { DataTablePagination, DataTableToolbar } from '@/components/data-table'
-import { roles } from '../data/data'
+import { roles, userStatusText } from '../data/data'
 import { type User } from '../data/schema'
 import { DataTableBulkActions } from './data-table-bulk-actions'
 import { usersColumns as columns } from './users-columns'
@@ -101,22 +102,22 @@ export function UsersTable({ data, search, navigate }: DataTableProps) {
     >
       <DataTableToolbar
         table={table}
-        searchPlaceholder='Filter users...'
+        searchPlaceholder='搜索用户名…'
         searchKey='username'
         filters={[
           {
             columnId: 'status',
-            title: 'Status',
+            title: common.status,
             options: [
-              { label: 'Active', value: 'active' },
-              { label: 'Inactive', value: 'inactive' },
-              { label: 'Invited', value: 'invited' },
-              { label: 'Suspended', value: 'suspended' },
+              { label: userStatusText.active, value: 'active' },
+              { label: userStatusText.inactive, value: 'inactive' },
+              { label: userStatusText.invited, value: 'invited' },
+              { label: userStatusText.suspended, value: 'suspended' },
             ],
           },
           {
             columnId: 'role',
-            title: 'Role',
+            title: common.role,
             options: roles.map((role) => ({ ...role })),
           },
         ]}
@@ -180,7 +181,7 @@ export function UsersTable({ data, search, navigate }: DataTableProps) {
                   colSpan={columns.length}
                   className='h-24 text-center'
                 >
-                  No results.
+                  {common.noResults}
                 </TableCell>
               </TableRow>
             )}

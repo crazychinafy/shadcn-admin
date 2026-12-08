@@ -1,4 +1,5 @@
 import { Link } from '@tanstack/react-router'
+import { navigation } from '@/locales/zh-CN/navigation'
 import {
   Card,
   CardContent,
@@ -16,11 +17,10 @@ export function ForgotPassword() {
       <Card className='max-w-sm gap-4 sm:min-w-sm'>
         <CardHeader>
           <CardTitle className='text-lg tracking-tight'>
-            Forgot Password
+            {navigation.forgotPassword}
           </CardTitle>
           <CardDescription>
-            Enter your registered email and <br /> we will send you a link to
-            reset your password.
+            请输入注册邮箱，我们会向你发送密码重置链接。
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -28,12 +28,12 @@ export function ForgotPassword() {
         </CardContent>
         <CardFooter>
           <p className='mx-auto px-8 text-center text-sm text-balance text-muted-foreground'>
-            Don't have an account?{' '}
+            还没有账户？
             <Link
               to='/sign-up'
               className='underline underline-offset-4 hover:text-primary'
             >
-              Sign up
+              {navigation.signUp}
             </Link>
             .
           </p>

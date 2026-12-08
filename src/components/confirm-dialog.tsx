@@ -1,3 +1,4 @@
+import { common } from '@/locales/zh-CN/common'
 import { cn } from '@/lib/utils'
 import {
   AlertDialog,
@@ -54,7 +55,7 @@ export function ConfirmDialog(props: ConfirmDialogProps) {
         {children}
         <AlertDialogFooter>
           <AlertDialogCancel disabled={isLoading}>
-            {cancelBtnText ?? 'Cancel'}
+            {cancelBtnText ?? common.cancel}
           </AlertDialogCancel>
           <Button
             type={form ? 'submit' : 'button'}
@@ -63,7 +64,7 @@ export function ConfirmDialog(props: ConfirmDialogProps) {
             variant={destructive ? 'destructive' : 'default'}
             disabled={disabled || isLoading}
           >
-            {confirmText ?? 'Continue'}
+            {confirmText ?? common.confirm}
           </Button>
         </AlertDialogFooter>
       </AlertDialogContent>

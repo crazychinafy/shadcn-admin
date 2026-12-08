@@ -1,4 +1,5 @@
 import { Link, useSearch } from '@tanstack/react-router'
+import { navigation } from '@/locales/zh-CN/navigation'
 import {
   Card,
   CardContent,
@@ -17,16 +18,16 @@ export function SignIn() {
     <AuthLayout>
       <Card className='max-w-sm gap-4'>
         <CardHeader>
-          <CardTitle className='text-lg tracking-tight'>Sign in</CardTitle>
+          <CardTitle className='text-lg tracking-tight'>
+            {navigation.signIn}
+          </CardTitle>
           <CardDescription>
-            Enter your email and password below to log into{' '}
-            <br className='max-sm:hidden' /> your account. Don't have an
-            account?{' '}
+            请输入邮箱和密码登录。还没有账户？
             <Link
               to='/sign-up'
               className='text-nowrap underline underline-offset-4 hover:text-primary'
             >
-              Sign Up
+              {navigation.signUp}
             </Link>
           </CardDescription>
         </CardHeader>
@@ -35,19 +36,19 @@ export function SignIn() {
         </CardContent>
         <CardFooter>
           <p className='px-8 text-center text-sm text-muted-foreground'>
-            By clicking sign in, you agree to our{' '}
+            登录即表示你同意
             <a
               href='/terms'
               className='underline underline-offset-4 hover:text-primary'
             >
-              Terms of Service
-            </a>{' '}
-            and{' '}
+              服务条款
+            </a>
+            和
             <a
               href='/privacy'
               className='underline underline-offset-4 hover:text-primary'
             >
-              Privacy Policy
+              隐私政策
             </a>
             .
           </p>

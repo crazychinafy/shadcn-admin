@@ -1,3 +1,6 @@
+import { common } from '@/locales/zh-CN/common'
+import { errors } from '@/locales/zh-CN/errors'
+import { navigation } from '@/locales/zh-CN/navigation'
 import {
   Construction,
   LayoutDashboard,
@@ -32,108 +35,108 @@ export const sidebarData: SidebarData = {
   },
   teams: [
     {
-      name: 'Shadcn Admin',
+      name: common.productName,
       logo: Command,
-      plan: 'Vite + ShadcnUI',
+      plan: '工作台',
     },
     {
-      name: 'Acme Inc',
+      name: '示例运营团队',
       logo: GalleryVerticalEnd,
-      plan: 'Enterprise',
+      plan: '企业版',
     },
     {
-      name: 'Acme Corp.',
+      name: '示例产品团队',
       logo: AudioWaveform,
-      plan: 'Startup',
+      plan: '初创版',
     },
   ],
   navGroups: [
     {
-      title: 'General',
+      title: navigation.general,
       items: [
         {
-          title: 'Dashboard',
+          title: navigation.dashboard,
           url: '/',
           icon: LayoutDashboard,
         },
         {
-          title: 'Tasks',
+          title: navigation.tasks,
           url: '/tasks',
           icon: ListTodo,
         },
         {
-          title: 'Apps',
+          title: navigation.apps,
           url: '/apps',
           icon: Package,
         },
         {
-          title: 'Chats',
+          title: navigation.chats,
           url: '/chats',
           badge: '3',
           icon: MessagesSquare,
         },
         {
-          title: 'Users',
+          title: navigation.users,
           url: '/users',
           icon: Users,
         },
       ],
     },
     {
-      title: 'Pages',
+      title: navigation.pages,
       items: [
         {
-          title: 'Auth',
+          title: navigation.auth,
           icon: ShieldCheck,
           items: [
             {
-              title: 'Sign In',
+              title: navigation.signIn,
               url: '/sign-in',
             },
             {
-              title: 'Sign In (2 Col)',
+              title: navigation.alternateSignIn,
               url: '/sign-in-2',
             },
             {
-              title: 'Sign Up',
+              title: navigation.signUp,
               url: '/sign-up',
             },
             {
-              title: 'Forgot Password',
+              title: navigation.forgotPassword,
               url: '/forgot-password',
             },
             {
-              title: 'OTP',
+              title: navigation.otp,
               url: '/otp',
             },
           ],
         },
         {
-          title: 'Errors',
+          title: navigation.errors,
           icon: Bug,
           items: [
             {
-              title: 'Unauthorized',
+              title: errors.unauthorized,
               url: '/errors/unauthorized',
               icon: Lock,
             },
             {
-              title: 'Forbidden',
+              title: errors.forbidden,
               url: '/errors/forbidden',
               icon: UserX,
             },
             {
-              title: 'Not Found',
+              title: errors.notFound,
               url: '/errors/not-found',
               icon: FileX,
             },
             {
-              title: 'Internal Server Error',
+              title: errors.server,
               url: '/errors/internal-server-error',
               icon: ServerOff,
             },
             {
-              title: 'Maintenance Error',
+              title: errors.maintenance,
               url: '/errors/maintenance-error',
               icon: Construction,
             },
@@ -142,41 +145,41 @@ export const sidebarData: SidebarData = {
       ],
     },
     {
-      title: 'Other',
+      title: navigation.other,
       items: [
         {
-          title: 'Settings',
+          title: navigation.settings,
           icon: Settings,
           items: [
             {
-              title: 'Profile',
+              title: navigation.profile,
               url: '/settings',
               icon: UserCog,
             },
             {
-              title: 'Account',
+              title: navigation.account,
               url: '/settings/account',
               icon: Wrench,
             },
             {
-              title: 'Appearance',
+              title: navigation.appearance,
               url: '/settings/appearance',
               icon: Palette,
             },
             {
-              title: 'Notifications',
+              title: navigation.notifications,
               url: '/settings/notifications',
               icon: Bell,
             },
             {
-              title: 'Display',
+              title: navigation.display,
               url: '/settings/display',
               icon: Monitor,
             },
           ],
         },
         {
-          title: 'Help Center',
+          title: navigation.help,
           url: '/help-center',
           icon: HelpCircle,
         },

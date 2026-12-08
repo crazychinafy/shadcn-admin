@@ -1,3 +1,4 @@
+import { errors } from '@/locales/zh-CN/errors'
 import { Button } from '@/components/ui/button'
 
 export function MaintenanceError() {
@@ -5,13 +6,12 @@ export function MaintenanceError() {
     <div className='h-svh'>
       <div className='m-auto flex h-full w-full flex-col items-center justify-center gap-2'>
         <h1 className='text-[7rem] leading-tight font-bold'>503</h1>
-        <span className='font-medium'>Website is under maintenance!</span>
+        <span className='font-medium'>{errors.maintenance}</span>
         <p className='text-center text-muted-foreground'>
-          The site is not available at the moment. <br />
-          We'll be back online shortly.
+          服务暂时不可用，请稍后再试。
         </p>
         <div className='mt-6 flex gap-4'>
-          <Button variant='outline'>Learn more</Button>
+          <Button variant='outline'>了解详情</Button>
         </div>
       </div>
     </div>

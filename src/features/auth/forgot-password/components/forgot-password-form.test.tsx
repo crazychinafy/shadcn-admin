@@ -24,8 +24,8 @@ describe('ForgotPasswordForm', () => {
     vi.clearAllMocks()
 
     screen = await render(<ForgotPasswordForm />)
-    emailInput = screen.getByRole('textbox', { name: /^Email$/i })
-    continueButton = screen.getByRole('button', { name: /^Continue$/i })
+    emailInput = screen.getByRole('textbox', { name: /^邮箱$/u })
+    continueButton = screen.getByRole('button', { name: /^发送重置链接$/u })
   })
 
   it('renders email field and continue button', async () => {
@@ -36,7 +36,7 @@ describe('ForgotPasswordForm', () => {
   it('shows validation when submitting empty form', async () => {
     await userEvent.click(continueButton)
     await expect
-      .element(screen.getByText(/^Please enter your email\.$/i))
+      .element(screen.getByText(/^请输入有效的邮箱地址。$/u))
       .toBeInTheDocument()
   })
 

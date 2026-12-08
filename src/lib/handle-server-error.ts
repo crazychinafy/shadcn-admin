@@ -1,4 +1,5 @@
 import { AxiosError } from 'axios'
+import { errors } from '@/locales/zh-CN/errors'
 import { toast } from 'sonner'
 
 export function handleServerError(error: unknown) {
@@ -7,7 +8,7 @@ export function handleServerError(error: unknown) {
     console.log(error)
   }
 
-  let errMsg = 'Something went wrong!'
+  let errMsg: string = errors.unexpected
 
   if (
     error &&
@@ -15,12 +16,12 @@ export function handleServerError(error: unknown) {
     'status' in error &&
     Number(error.status) === 204
   ) {
-    errMsg = 'No content.'
+    errMsg = errors.noContent
   }
 
   if (error instanceof AxiosError) {
     const title = error.response?.data?.title
-    if (typeof title === 'string' && title.length > 0) {
+    if (typeof title === 'string' && /\p{Script=Han}/u.test(title)) {
       errMsg = title
     }
   }

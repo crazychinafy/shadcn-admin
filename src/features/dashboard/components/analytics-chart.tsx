@@ -2,37 +2,37 @@ import { Area, AreaChart, ResponsiveContainer, XAxis, YAxis } from 'recharts'
 
 const data = [
   {
-    name: 'Mon',
+    name: '周一',
     clicks: Math.floor(Math.random() * 900) + 100,
     uniques: Math.floor(Math.random() * 700) + 80,
   },
   {
-    name: 'Tue',
+    name: '周二',
     clicks: Math.floor(Math.random() * 900) + 100,
     uniques: Math.floor(Math.random() * 700) + 80,
   },
   {
-    name: 'Wed',
+    name: '周三',
     clicks: Math.floor(Math.random() * 900) + 100,
     uniques: Math.floor(Math.random() * 700) + 80,
   },
   {
-    name: 'Thu',
+    name: '周四',
     clicks: Math.floor(Math.random() * 900) + 100,
     uniques: Math.floor(Math.random() * 700) + 80,
   },
   {
-    name: 'Fri',
+    name: '周五',
     clicks: Math.floor(Math.random() * 900) + 100,
     uniques: Math.floor(Math.random() * 700) + 80,
   },
   {
-    name: 'Sat',
+    name: '周六',
     clicks: Math.floor(Math.random() * 900) + 100,
     uniques: Math.floor(Math.random() * 700) + 80,
   },
   {
-    name: 'Sun',
+    name: '周日',
     clicks: Math.floor(Math.random() * 900) + 100,
     uniques: Math.floor(Math.random() * 700) + 80,
   },
@@ -58,6 +58,7 @@ export function AnalyticsChart() {
         <Area
           type='monotone'
           dataKey='clicks'
+          name='点击量'
           stroke='currentColor'
           className='text-primary'
           fill='currentColor'
@@ -66,6 +67,7 @@ export function AnalyticsChart() {
         <Area
           type='monotone'
           dataKey='uniques'
+          name='独立访客'
           stroke='currentColor'
           className='text-muted-foreground'
           fill='currentColor'

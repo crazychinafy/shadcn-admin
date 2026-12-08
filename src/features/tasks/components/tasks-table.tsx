@@ -12,6 +12,7 @@ import {
   getSortedRowModel,
   useReactTable,
 } from '@tanstack/react-table'
+import { common } from '@/locales/zh-CN/common'
 import { cn } from '@/lib/utils'
 import { useTableUrlState } from '@/hooks/use-table-url-state'
 import {
@@ -113,16 +114,16 @@ export function TasksTable({ data }: DataTableProps) {
     >
       <DataTableToolbar
         table={table}
-        searchPlaceholder='Filter by title or ID...'
+        searchPlaceholder='按标题或编号搜索…'
         filters={[
           {
             columnId: 'status',
-            title: 'Status',
+            title: common.status,
             options: statuses,
           },
           {
             columnId: 'priority',
-            title: 'Priority',
+            title: '优先级',
             options: priorities,
           },
         ]}
@@ -183,7 +184,7 @@ export function TasksTable({ data }: DataTableProps) {
                   colSpan={columns.length}
                   className='h-24 text-center'
                 >
-                  No results.
+                  {common.noResults}
                 </TableCell>
               </TableRow>
             )}

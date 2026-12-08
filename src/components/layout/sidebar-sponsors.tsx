@@ -22,7 +22,7 @@ export function SidebarSponsors() {
 
   return (
     <div className='flex flex-col gap-1.5 px-2 pb-1 group-data-[collapsible=icon]:hidden'>
-      <span className='text-xs text-sidebar-foreground/70'>Sponsored</span>
+      <span className='text-xs text-sidebar-foreground/70'>赞助商</span>
       <a
         href='https://www.shadcnblocks.com/admin-dashboard'
         target='_blank'
@@ -31,7 +31,7 @@ export function SidebarSponsors() {
       >
         <ShadcnblocksLogo />
         Shadcnblocks
-        <span className='sr-only'> (opens in a new tab)</span>
+        <span className='sr-only'> （在新标签页中打开）</span>
         <ArrowUpRight className='ms-auto size-3.5 text-muted-foreground rtl:-rotate-90' />
       </a>
     </div>
