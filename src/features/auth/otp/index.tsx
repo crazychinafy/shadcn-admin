@@ -16,7 +16,11 @@ export function Otp() {
     <AuthLayout>
       <Card className='max-w-md gap-4'>
         <CardHeader>
-          <CardTitle className='text-base tracking-tight'>
+          <CardTitle
+            role='heading'
+            aria-level={2}
+            className='text-base tracking-tight'
+          >
             {navigation.otp}
           </CardTitle>
           <CardDescription>请输入发到你邮箱的验证码。</CardDescription>

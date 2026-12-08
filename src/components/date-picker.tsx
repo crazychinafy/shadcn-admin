@@ -25,7 +25,7 @@ export function DatePicker({
         <Button
           variant='outline'
           data-empty={!selected}
-          className='w-60 justify-start text-start font-normal data-[empty=true]:text-muted-foreground'
+          className='w-60 max-w-full justify-start text-start font-normal data-[empty=true]:text-muted-foreground'
         >
           {selected ? (
             calendarDate.format(selected)

@@ -16,7 +16,11 @@ export function ForgotPassword() {
     <AuthLayout>
       <Card className='max-w-sm gap-4 sm:min-w-sm'>
         <CardHeader>
-          <CardTitle className='text-lg tracking-tight'>
+          <CardTitle
+            role='heading'
+            aria-level={2}
+            className='text-lg tracking-tight'
+          >
             {navigation.forgotPassword}
           </CardTitle>
           <CardDescription>

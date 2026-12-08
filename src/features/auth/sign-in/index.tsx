@@ -18,7 +18,11 @@ export function SignIn() {
     <AuthLayout>
       <Card className='max-w-sm gap-4'>
         <CardHeader>
-          <CardTitle className='text-lg tracking-tight'>
+          <CardTitle
+            role='heading'
+            aria-level={2}
+            className='text-lg tracking-tight'
+          >
             {navigation.signIn}
           </CardTitle>
           <CardDescription>

@@ -103,11 +103,11 @@ export function Apps() {
             查看可集成的应用及其连接状态。
           </p>
         </div>
-        <div className='my-4 flex items-end justify-between sm:my-0 sm:items-center'>
+        <div className='my-4 flex items-end justify-between gap-2 sm:my-0 sm:items-center'>
           <div className='flex flex-col gap-4 sm:my-4 sm:flex-row'>
             <Input
               placeholder='搜索应用…'
-              className='h-9 w-40 lg:w-62.5'
+              className='h-9 w-40 max-w-full lg:w-62.5'
               value={searchTerm}
               onChange={handleSearch}
             />

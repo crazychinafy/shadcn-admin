@@ -2,6 +2,8 @@
 @import 'tw-animate-css';
 @import './theme.css';
 
+@source inline('font-inter font-manrope');
+
 @custom-variant dark (&:is(.dark *));
 
 @layer base {
@@ -14,6 +16,7 @@
     @apply overflow-x-hidden bg-background;
   }
   body {
+    line-break: strict;
     @apply min-h-svh w-full bg-background text-foreground has-[div[data-variant='inset']]:bg-sidebar;
   }
 
